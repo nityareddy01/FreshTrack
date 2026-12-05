@@ -68,11 +68,19 @@ h1, h2, h3, h4, h5, h6 {
     color: #183B32 !important;
 }
 
-/* Alert text */
-[data-testid="stMain"] [data-testid="stAlert"] *,
-[data-testid="stMain"] [data-testid="stAlert"] p,
-[data-testid="stMain"] [data-testid="stAlert"] strong {
-    color: #FFFFFF !important;
+/* Alert text visibility in both themes */
+[data-testid="stMain"] [data-testid="stAlert"] {
+    background-color: #E8F0E9 !important;
+    border-radius: 10px;
+}
+
+[data-testid="stMain"] [data-testid="stAlert"] * {
+    color: #183B32 !important;
+}
+
+[data-testid="stAlert"] [data-baseweb="notification"] {
+    background-color: #E8F0E9 !important;
+    color: #183B32 !important;
 }
 
 /* Dashboard metric cards */
