@@ -190,11 +190,33 @@ if page == "Dashboard":
         st.subheader("Inventory by Category")
         category_data = df.groupby("Category")["Quantity"].sum().reset_index()
         fig = px.pie(
-            category_data,
-            names="Category",
-            values="Quantity",
-            hole=0.55
-        )
+    category_data,
+    names="Category",
+    values="Quantity",
+    hole=0.55,
+    color="Category",
+    color_discrete_map={
+        "Meat": "#C0392B",
+        "Vegetables": "#4C956C",
+        "Dairy": "#FFFFFF",
+        "Grains": "#A67C52",
+        "Fruits": "#E9A23B",
+        "Other": "#8C9BA5"
+    }
+)
+
+fig.update_traces(
+    marker=dict(
+        line=dict(color="#183B32", width=1.5)
+    ),
+    textfont=dict(color="#183B32")
+)
+
+fig.update_layout(
+    paper_bgcolor="#F7F9F6",
+    plot_bgcolor="#F7F9F6",
+    font=dict(color="#183B32")
+)
         fig.update_layout(
             margin=dict(t=10, b=10, l=5, r=5),
             showlegend=True
