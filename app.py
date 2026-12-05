@@ -6,7 +6,7 @@ from datetime import date, timedelta
 # ---------------- PAGE CONFIG ----------------
 st.set_page_config(
     page_title="Tally | Food Inventory ",
-    page_icon="🥬",
+    page_icon="📦",
     layout="wide"
 )
 
