@@ -52,10 +52,17 @@ h1, h2, h3, h4, h5, h6 {
     color: #183B32 !important;
 }
 
-/* Main text */
-[data-testid="stMain"] p,
+/* Main text, excluding alerts */
+[data-testid="stMain"] p:not([data-testid="stAlert"] p),
 [data-testid="stMain"] label {
     color: #183B32 !important;
+}
+
+/* Alert text */
+[data-testid="stMain"] [data-testid="stAlert"] *,
+[data-testid="stMain"] [data-testid="stAlert"] p,
+[data-testid="stMain"] [data-testid="stAlert"] strong {
+    color: #FFFFFF !important;
 }
 
 /* Dashboard metric cards */
