@@ -21,9 +21,31 @@ st.markdown("""
     color: #183B32;
 }
 
-/* Top header */
+/* Top navigation header */
 [data-testid="stHeader"] {
     background-color: #F7F9F6;
+    color: #183B32 !important;
+}
+
+/* Top navigation icons */
+[data-testid="stHeader"] svg,
+[data-testid="stToolbar"] svg {
+    color: #183B32 !important;
+    fill: currentColor !important;
+    opacity: 1 !important;
+}
+
+/* Top navigation buttons */
+[data-testid="stHeader"] button,
+[data-testid="stToolbar"] button {
+    color: #183B32 !important;
+    opacity: 1 !important;
+}
+
+/* Icon hover effect */
+[data-testid="stToolbar"] button:hover {
+    background-color: #DCE7DF !important;
+    border-radius: 8px;
 }
 
 /* Sidebar */
