@@ -486,18 +486,51 @@ elif page == "Reports":
         yaxis=dict(gridcolor="#DCE7DF")
     )
 
+    
     st.plotly_chart(
         fig1,
         use_container_width=True,
         theme=None
     )
+
+    st.subheader("Inventory Value by Category")
+
+    value_data = df.groupby("Category")["Stock Value"].sum().reset_index()
+
     fig2 = px.bar(
         value_data,
         x="Category",
         y="Stock Value",
-        title="Estimated Inventory Value (₹)"
+        color="Category",
+        title="Estimated Inventory Value (₹)",
+        color_discrete_map={
+            "Vegetables": "#008000",
+            "Meat": "#FF4545",
+            "Dairy": "#FFFFFF",
+            "Grains": "#CD853F",
+            "Fruits": "#FFA500",
+            "Other": "#38BDF8"
+        }
     )
-    st.plotly_chart(fig2, use_container_width=True)
+
+    fig2.update_traces(
+        marker_line_color="#183B32",
+        marker_line_width=1.5
+    )
+
+    fig2.update_layout(
+        paper_bgcolor="#F7F9F6",
+        plot_bgcolor="#F7F9F6",
+        font=dict(color="#183B32"),
+        xaxis=dict(showgrid=False),
+        yaxis=dict(gridcolor="#DCE7DF")
+    )
+
+    st.plotly_chart(
+        fig2,
+        use_container_width=True,
+        theme=None
+    )
 
     st.subheader("Inventory Summary")
     report = df[[
