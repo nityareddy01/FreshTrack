@@ -27,25 +27,25 @@ st.markdown("""
     color: #183B32 !important;
 }
 
-/* Toolbar icon colours */
+/* Top navigation icons */
 [data-testid="stHeader"] svg,
 [data-testid="stToolbar"] svg {
     color: #183B32 !important;
+    fill: currentColor !important;
     opacity: 1 !important;
 }
 
-/* Override individual SVG path colours */
-[data-testid="stHeader"] svg path,
-[data-testid="stToolbar"] svg path {
-    fill: #183B32 !important;
-}
-
-/* Toolbar buttons and links */
+/* Top navigation buttons */
 [data-testid="stHeader"] button,
-[data-testid="stToolbar"] button,
-[data-testid="stToolbar"] a {
+[data-testid="stToolbar"] button {
     color: #183B32 !important;
     opacity: 1 !important;
+}
+
+/* Icon hover effect */
+[data-testid="stToolbar"] button:hover {
+    background-color: #DCE7DF !important;
+    border-radius: 8px;
 }
 
 /* Sidebar */
