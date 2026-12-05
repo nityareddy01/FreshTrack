@@ -168,7 +168,7 @@ df["Stock Value"] = df["Quantity"] * df["Price"]
 
 # ---------------- SIDEBAR ----------------
 with st.sidebar:
-    st.markdown("# 🥬 Tally")
+    st.markdown("# 📦 Tally")
     st.caption("SMART FOOD INVENTORY")
     st.divider()
 
