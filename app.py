@@ -198,13 +198,13 @@ if page == "Dashboard":
             values="Quantity",
             hole=0.55,
             color="Category",
-            color_discrete_map={
-                "Meat": "#C0392B",
-                "Vegetables": "#4C956C",
+                        color_discrete_map={
+                "Meat": "#FF4545",
+                "Vegetables": "#32CD32",
                 "Dairy": "#FFFFFF",
-                "Grains": "#A67C52",
-                "Fruits": "#E9A23B",
-                "Other": "#8C9BA5"
+                "Grains": "#CD853F",
+                "Fruits": "#FFA500",
+                "Other": "#38BDF8"
             }
         )
 
