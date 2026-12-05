@@ -11,25 +11,78 @@ st.set_page_config(
 )
 
 # ---------------- DESIGN ----------------
+
 st.markdown("""
 <style>
-.stApp { background-color: #F7F9F6; }
+
+/* Main background */
+.stApp {
+    background-color: #F7F9F6;
+    color: #183B32;
+}
+
+/* Top header */
+[data-testid="stHeader"] {
+    background-color: #F7F9F6;
+}
+
+/* Sidebar */
 [data-testid="stSidebar"] {
     background-color: #183B32;
 }
-[data-testid="stSidebar"] * { color: white !important; }
-h1, h2, h3 { color: #183B32; }
-div[data-testid="stMetric"] {
-    background: white;
-    padding: 18px;
-    border-radius: 12px;
-    border: 1px solid #E5EBE5;
+
+[data-testid="stSidebar"] * {
+    color: #FFFFFF !important;
 }
-.stButton > button {
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    color: #183B32 !important;
+}
+
+/* Main text */
+[data-testid="stMain"] p,
+[data-testid="stMain"] label {
+    color: #183B32 !important;
+}
+
+/* Dashboard metric cards */
+[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #DCE7DF;
+    box-shadow: 0 2px 8px rgba(24,59,50,0.06);
+}
+
+/* Metric labels and numbers */
+[data-testid="stMetricLabel"] *,
+[data-testid="stMetricValue"] * {
+    color: #183B32 !important;
+}
+
+/* Buttons */
+.stButton > button,
+.stDownloadButton > button,
+.stFormSubmitButton > button {
     background-color: #285C49;
-    color: white;
+    color: #FFFFFF !important;
+    border: none;
     border-radius: 8px;
 }
+
+.stButton > button:hover,
+.stDownloadButton > button:hover,
+.stFormSubmitButton > button:hover {
+    background-color: #183B32;
+    color: #FFFFFF !important;
+}
+
+/* Dividers */
+hr {
+    border-color: #DCE7DF !important;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
