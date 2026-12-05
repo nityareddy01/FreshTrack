@@ -200,7 +200,7 @@ if page == "Dashboard":
             color="Category",
                         color_discrete_map={
                 "Meat": "#FF4545",
-                "Vegetables": "#32CD32",
+                "Vegetables": "#008000",
                 "Dairy": "#FFFFFF",
                 "Grains": "#CD853F",
                 "Fruits": "#FFA500",
