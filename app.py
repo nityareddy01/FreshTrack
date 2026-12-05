@@ -13,15 +13,14 @@ st.set_page_config(
 # ---------------- DESIGN ----------------
 
 st.markdown("""
+
+<style>
 /* Fix alert text visibility */
 [data-testid="stAlert"] p,
 [data-testid="stAlert"] strong,
 [data-testid="stAlert"] span,
 [data-testid="stAlert"] li {
     color: #FFFFFF !important;
-}
-<style>
-
 /* Main background */
 .stApp {
     background-color: #F7F9F6;
