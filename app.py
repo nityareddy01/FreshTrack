@@ -68,18 +68,19 @@ h1, h2, h3, h4, h5, h6 {
     color: #183B32 !important;
 }
 
-/* Alert text visibility in both themes */
-[data-testid="stMain"] [data-testid="stAlert"] {
+/* Consistent alerts in light and dark mode */
+.stApp [data-testid="stAlert"],
+.stApp [data-testid="stAlertContainer"],
+.stApp [data-testid="stAlert"] [role="alert"],
+.stApp [data-testid="stAlert"] [data-baseweb="notification"] {
     background-color: #E8F0E9 !important;
-    border-radius: 10px;
-}
-
-[data-testid="stMain"] [data-testid="stAlert"] * {
+    border-radius: 10px !important;
     color: #183B32 !important;
 }
 
-[data-testid="stAlert"] [data-baseweb="notification"] {
-    background-color: #E8F0E9 !important;
+/* Force readable alert text */
+.stApp [data-testid="stAlert"] *,
+.stApp [data-testid="stAlertContainer"] * {
     color: #183B32 !important;
 }
 
