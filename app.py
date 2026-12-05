@@ -13,11 +13,6 @@ st.set_page_config(
 # ---------------- DESIGN ----------------
 
 st.markdown("""
-/* Fix alert text across all pages */
-.stApp [data-testid="stAlert"],
-.stApp [data-testid="stAlert"] * {
-    color: #FFFFFF !important;
-}
 /* Fix alert text visibility */
 [data-testid="stAlert"] p,
 [data-testid="stAlert"] strong,
