@@ -214,7 +214,7 @@ if page == "Dashboard":
                 "Dairy": "#FFFFFF",
                 "Grains": "#C4A35A",
                 "Fruits": "#FFA500",
-                "Other": "#38BDF8"
+                "Other": "#D3D3D3"
             }
         )
 
@@ -509,7 +509,7 @@ elif page == "Reports":
             "Dairy": "#FFFFFF",
             "Grains": "#C4A35A",
             "Fruits": "#FFA500",
-            "Other": "#38BDF8"
+            "Other": "#D3D3D3"
         }
     )
 
