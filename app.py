@@ -5,7 +5,7 @@ from datetime import date, timedelta
 
 # ---------------- PAGE CONFIG ----------------
 st.set_page_config(
-    page_title="Tally | Food Inventory ",
+    page_title="tally | Food Inventory ",
     page_icon="📦",
     layout="wide"
 )
@@ -168,7 +168,7 @@ df["Stock Value"] = df["Quantity"] * df["Price"]
 
 # ---------------- SIDEBAR ----------------
 with st.sidebar:
-    st.markdown("# 📦 Tally")
+    st.markdown("# 📦 tally")
     st.caption("SMART FOOD INVENTORY")
     st.divider()
 
