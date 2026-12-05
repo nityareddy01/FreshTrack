@@ -211,7 +211,7 @@ if page == "Dashboard":
                         color_discrete_map={
                 "Meat": "#FF4545",
                 "Vegetables": "#008000",
-                "Dairy": "#FFFFFF",
+                "Other": "#38BDF8"
                 "Grains": "#C4A35A",
                 "Fruits": "#FFA500",
                 "Other": "#D3D3D3"
@@ -506,7 +506,7 @@ elif page == "Reports":
         color_discrete_map={
             "Vegetables": "#008000",
             "Meat": "#FF4545",
-            "Dairy": "#FFFFFF",
+            "Other": "#38BDF8"
             "Grains": "#C4A35A",
             "Fruits": "#FFA500",
             "Other": "#D3D3D3"
