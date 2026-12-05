@@ -492,5 +492,5 @@ elif page == "Reports":
 st.divider()
 st.caption(
     "FreshTrack | Smart Food Inventory Management System | "
-    "Academic Prototype • Sample Data"
+    "MIS Prototype • Sample Data"
 )
