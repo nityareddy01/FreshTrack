@@ -168,7 +168,7 @@ df["Stock Value"] = df["Quantity"] * df["Price"]
 
 # ---------------- SIDEBAR ----------------
 with st.sidebar:
-    st.markdown("# 🥬 FreshTrack")
+    st.markdown("# 🥬 Tally")
     st.caption("SMART FOOD INVENTORY")
     st.divider()
 
@@ -551,7 +551,7 @@ elif page == "Reports":
     st.download_button(
         "⬇️ Download Inventory Report (CSV)",
         data=csv,
-        file_name="FreshTrack_Inventory_Report.csv",
+        file_name="Tally_Inventory_Report.csv",
         mime="text/csv"
     )
 
