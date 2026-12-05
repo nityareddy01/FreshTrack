@@ -136,7 +136,7 @@ def get_status(row):
 
 def status_color(status):
     colors = {
-        "Expired": "🔴",
+        "Expired": "⚫️",
         "Out of stock": "🔴",
         "Low stock": "🟠",
         "Expiring soon": "🟡",
