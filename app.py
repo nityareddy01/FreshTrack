@@ -453,17 +453,44 @@ elif page == "Reports":
     st.divider()
 
     st.subheader("Stock Quantity by Ingredient")
+   
+    st.subheader("Stock Quantity by Ingredient")
+
     fig1 = px.bar(
         df,
         x="Ingredient",
         y="Quantity",
         color="Category",
-        title="Current Ingredient Stock"
+        title="Current Ingredient Stock",
+        color_discrete_map={
+            "Vegetables": "#008000",
+            "Meat": "#FF4545",
+            "Dairy": "#FFFFFF",
+            "Grains": "#CD853F",
+            "Fruits": "#FFA500",
+            "Other": "#38BDF8"
+        },
+        hover_data=["Unit"]
     )
-    st.plotly_chart(fig1, use_container_width=True)
 
-    st.subheader("Inventory Value by Category")
-    value_data = df.groupby("Category")["Stock Value"].sum().reset_index()
+    fig1.update_traces(
+        marker_line_color="#183B32",
+        marker_line_width=1.5
+    )
+
+    fig1.update_layout(
+        paper_bgcolor="#F7F9F6",
+        plot_bgcolor="#F7F9F6",
+        font=dict(color="#183B32"),
+        xaxis=dict(showgrid=False),
+        yaxis=dict(gridcolor="#DCE7DF")
+    )
+
+    st.plotly_chart(
+        fig1,
+        use_container_width=True,
+        theme=None
+    )
     fig2 = px.bar(
         value_data,
         x="Category",
