@@ -208,10 +208,11 @@ if page == "Dashboard":
             values="Quantity",
             hole=0.55,
             color="Category",
-                        color_discrete_map={
+            color_discrete_map={
                 "Meat": "#FF4545",
-                "Fresh Produce": "#008000",        
-                "Dairy": "#38BDF8"
+                "Vegetables": "#008000",
+                "Dairy": "#87CEEB",
+                "Grains": "#C4A35A",
                 "Fruits": "#FFA500",
                 "Other": "#D3D3D3"
             }
@@ -503,12 +504,13 @@ elif page == "Reports":
         color="Category",
         title="Estimated Inventory Value (₹)",
         color_discrete_map={
-            "Vegetables": "#008000",
-            "Meat": "#FF4545",
-            "Other": "#38BDF8"            
-            "Fruits": "#FFA500",
-            "Other": "#D3D3D3"
-        }
+                "Meat": "#FF4545",
+                "Vegetables": "#008000",
+                "Dairy": "#87CEEB",
+                "Grains": "#C4A35A",
+                "Fruits": "#FFA500",
+                "Other": "#D3D3D3"
+            }
     )
 
     fig2.update_traces(
