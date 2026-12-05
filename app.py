@@ -332,7 +332,7 @@ elif page == "Expiry Tracker":
     c1.metric("Expired Ingredients", len(expired))
     c2.metric("Expiring Within 3 Days", len(soon))
 
-    st.subheader("🔴 Expired Ingredients")
+    st.subheader("⚫️ Expired Ingredients")
     if expired.empty:
         st.success("No expired ingredients.")
     else:
