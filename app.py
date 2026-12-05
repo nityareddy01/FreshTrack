@@ -5,7 +5,7 @@ from datetime import date, timedelta
 
 # ---------------- PAGE CONFIG ----------------
 st.set_page_config(
-    page_title="FreshTrack | Food Inventory",
+    page_title="Tally | Food Inventory ",
     page_icon="🥬",
     layout="wide"
 )
@@ -558,6 +558,6 @@ elif page == "Reports":
 # ---------------- FOOTER ----------------
 st.divider()
 st.caption(
-    "FreshTrack | Smart Food Inventory Management System | "
+    "Tally | Smart Food Inventory Management System | "
     "MIS Prototype • Sample Data"
 )
